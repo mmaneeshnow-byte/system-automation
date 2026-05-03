@@ -1,0 +1,32 @@
+# Logs
+*.log
+logs/
+
+# Backup files
+*.tar.gz
+*.tar.bz2
+*.zip
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Reports
+maintenance_report_*.txt
+backup.log
+
+# Local configuration
+local_config.sh
+.env
